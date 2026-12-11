@@ -108,7 +108,7 @@ in
       '';
       # many systems that dont use nfs for /home dont need it to be mounted at
       # all times with a warm cache.
-      default = if cfg.asRemote then "10m" else 0;
+      default = if cfg.asRemote then "10m" else null;
     };
 
     softerr = lib.mkOption {
